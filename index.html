@@ -247,6 +247,10 @@
       body { padding-bottom: 84px; }
       .grid > *, .flex > * { min-width: 0; }
       #armador .occ-btn { white-space: normal; }
+      .overflow-x-auto > * { flex-shrink: 0 !important; min-width: auto !important; }
+      #guestCountLabel { white-space: nowrap; flex-shrink: 0; font-size: .8rem; }
+      #armador .font-display.text-lg { font-size: 1.02rem; line-height: 1.25; }
+      #catChips { padding-bottom: 6px; }
       h1, h2, h3, h4, .font-display { overflow-wrap: anywhere; hyphens: auto; -webkit-hyphens: auto; }
       img { max-width: 100%; }
     }
@@ -1019,12 +1023,14 @@
       </div>
       <div class="text-sm space-y-2">
         <div class="font-display font-bold text-white text-base mb-2">Síguenos</div>
-        <div class="flex flex-col gap-2">
-          <a href="https://www.instagram.com/comercialrommy" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl font-bold text-sm transition hover:scale-105 bg-pink-500/15 text-pink-300 hover:bg-pink-500/25"><i data-lucide="instagram" class="w-4 h-4"></i> Instagram @comercialrommy</a>
-          <a href="https://wa.me/56956107006?text=Hola%20Comercial%20Rommy%2C%20quiero%20consultar%20por%20productos" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl font-bold text-sm transition hover:scale-105 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25"><i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp +56 9 5610 7006</a>
-          <a href="mailto:comercialrommy@gmail.com" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl font-bold text-sm transition hover:scale-105 bg-sky-500/15 text-sky-300 hover:bg-sky-500/25 select-all"><i data-lucide="mail" class="w-4 h-4"></i> comercialrommy@gmail.com</a>
+        <div class="flex items-center gap-3 flex-wrap">
+          <a href="https://www.instagram.com/comercialrommy" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Comercial Rommy" class="w-12 h-12 rounded-full overflow-hidden shadow-lg ring-2 ring-white/10 transition hover:scale-110 hover:ring-white/40 block"><img src="img/iconos/instagram.png" alt="Instagram" class="w-full h-full"></a>
+          <a id="socialTiktok" hidden href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Comercial Rommy" class="w-12 h-12 rounded-full overflow-hidden shadow-lg ring-2 ring-white/10 transition hover:scale-110 hover:ring-white/40 block"><img src="img/iconos/tiktok.png" alt="TikTok" class="w-full h-full"></a>
+          <a id="socialFacebook" hidden href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Comercial Rommy" class="w-12 h-12 rounded-full overflow-hidden shadow-lg ring-2 ring-white/10 transition hover:scale-110 hover:ring-white/40 block"><img src="img/iconos/facebook.png" alt="Facebook" class="w-full h-full"></a>
+          <a href="https://wa.me/56956107006?text=Hola%20Comercial%20Rommy%2C%20quiero%20consultar%20por%20productos" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Comercial Rommy" class="w-12 h-12 rounded-full overflow-hidden shadow-lg ring-2 ring-white/10 transition hover:scale-110 hover:ring-white/40 block"><img src="img/iconos/whatsapp.png" alt="WhatsApp" class="w-full h-full"></a>
         </div>
-        <div class="pt-4 text-xs text-slate-500">Diseño web desarrollado por <strong class="text-slate-300">FREENORTE</strong></div>
+        <a href="mailto:comercialrommy@gmail.com" class="inline-flex items-center gap-2 mt-3 px-3 py-2 rounded-xl font-bold text-sm bg-sky-500/15 text-sky-300 hover:bg-sky-500/25 transition"><i data-lucide="mail" class="w-4 h-4"></i> comercialrommy@gmail.com</a>
+        <div class="pt-5 text-xs text-slate-500 flex items-center gap-2 flex-wrap">Diseño web desarrollado por <img src="img/iconos/freenorte.png" alt="FREENORTE" class="h-7 w-auto rounded-md"></div>
       </div>
     </div>
   </footer>
@@ -1038,8 +1044,8 @@
     </button>
     <a href="https://wa.me/56956107006?text=Hola%20Comercial%20Rommy%2C%20quiero%20consultar%20por%20productos" target="_blank" rel="noopener noreferrer"
        aria-label="Escribir por WhatsApp"
-       class="pointer-events-auto w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white shadow-2xl flex items-center justify-center transition hover:scale-110">
-      <i data-lucide="message-circle" class="w-7 h-7"></i>
+       class="pointer-events-auto w-14 h-14 rounded-full shadow-2xl flex items-center justify-center transition hover:scale-110 overflow-hidden">
+      <img src="img/iconos/whatsapp.png" alt="" class="w-full h-full">
     </a>
   </div>
 
