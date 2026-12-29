@@ -235,7 +235,20 @@
     .prod-card img { transition: transform .35s ease; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
+  
+    /* ===== AJUSTES SOLO PARA CELULAR (iPhone y Android) — el computador queda igual ===== */
+    @media (max-width: 767px) {
+      .balloon-wrap, .hint-globos { display: none !important; }
+      .real-foil-slice, .curtain-shimmer { animation: none !important; }
+      header.sticky, .backdrop-blur, .backdrop-blur-md { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+      header.sticky { background: #ffffff !important; }
+      #floatingCartPill { padding: 9px 14px !important; gap: 8px !important; }
+      #floatingBar a[aria-label="Escribir por WhatsApp"] { transform: scale(.88); transform-origin: bottom right; }
+      body { padding-bottom: 84px; }
+      html, body { overflow-x: hidden; }
+      img { max-width: 100%; }
+    }
+</style>
 </head>
 <body>
 
@@ -338,7 +351,7 @@
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-extrabold">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Alto Hospicio · Pasillo F, Locales 13 y 14
               </span>
-              <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-600 text-xs font-extrabold">
+              <span class="hint-globos inline-flex items-center gap-1 px-3 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-600 text-xs font-extrabold">
                 🎈 Toca los globos flotantes
               </span>
             </div>
